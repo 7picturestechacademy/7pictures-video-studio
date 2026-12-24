@@ -1,0 +1,8 @@
+{
+  "name": "7Pictures Video Studio",
+  "description": "Plan short AI-assisted videos client-side with scripts, character lock, scene prompts, voice pacing, captions, and export packs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
